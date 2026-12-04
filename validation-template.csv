@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Intent: password reset | Action: answer,Intent: password reset | Action: answer,PASS,Screenshot T01
+T02,Missing or empty input,Intent: unknown request | Action: abstain,No input received,PASS,Screenshot T02
+T03,Constraint violation,Intent: unknown request | Action: abstain,Intent: unknown request | Action: abstain,PASS,Screenshot T03
